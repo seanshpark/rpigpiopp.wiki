@@ -1,12 +1,12 @@
-## LED blink
+## I2C for LED blink, LCD1602, OLED126x64
 - GPIO2 : DATA
 - GPIO3 : CLK
 
-## Dot Matrix
+## 2x8x8 Dot Matrix
 - GPIO10 : SPI0, MOSI
 - GPIO11 : SPI0, MISO
 - GPIO8. : SPI0, CS0
 
-## LCD, OLED
+## 7SEG LED, OLED
 - GPIO23 : GPIO CLK
 - GPIO24 : GPIO DATA
