@@ -1,0 +1,12 @@
+## LED blink
+- GPIO2
+- GPIO3
+
+## Dot Matrix
+- GPIO10 : SPI0, MOSI
+- GPIO11 : SPI0, MISO
+- GPIO8. : SPI0, CS0
+
+## LCD, OLED
+- GPIO23 : 
+- GPIO24 : 
