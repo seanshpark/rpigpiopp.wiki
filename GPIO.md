@@ -1,6 +1,6 @@
 ## LED blink
-- GPIO2
-- GPIO3
+- GPIO2 : DATA
+- GPIO3 : CLK
 
 ## Dot Matrix
 - GPIO10 : SPI0, MOSI
@@ -8,5 +8,5 @@
 - GPIO8. : SPI0, CS0
 
 ## LCD, OLED
-- GPIO23 : 
-- GPIO24 : 
+- GPIO23 : GPIO CLK
+- GPIO24 : GPIO DATA
